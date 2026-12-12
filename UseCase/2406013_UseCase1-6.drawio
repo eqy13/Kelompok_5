@@ -1,0 +1,299 @@
+<mxfile host="65bd71144e">
+    <diagram id="ipXUerhfkhQMCdRi6QQo" name="UC1">
+        <mxGraphModel dx="1577" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-15" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=200;height=40;" value="Moring Fajar Jaya" vertex="1">
+                    <mxGeometry height="450" width="460" x="100" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-18" parent="daHKXKmJ0YvbP9MQNsIf-15" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="200" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-16" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="10" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-20" edge="1" parent="1" source="daHKXKmJ0YvbP9MQNsIf-17" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="daHKXKmJ0YvbP9MQNsIf-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-17" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="10" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="daHKXKmJ0YvbP9MQNsIf-19" edge="1" parent="1" source="daHKXKmJ0YvbP9MQNsIf-16" style="edgeStyle=none;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="daHKXKmJ0YvbP9MQNsIf-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="VkCfGz9SURN6r4OWkwdV" name="UC2">
+        <mxGraphModel dx="828" dy="958" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="DceATSlRpGMMkKY4C4FG-0"/>
+                <mxCell id="DceATSlRpGMMkKY4C4FG-1" parent="DceATSlRpGMMkKY4C4FG-0"/>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-8" parent="DceATSlRpGMMkKY4C4FG-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="Moring Fajar Jaya" vertex="1">
+                    <mxGeometry height="560" width="560" x="190" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-9" parent="rTdd7VrtHyA9nsqa02au-8" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC02&#xa;Melihat Katalog Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="160" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="PLhHAtMGk9FKuR4mlQ3d-0" parent="rTdd7VrtHyA9nsqa02au-8" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="150" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-12" edge="1" parent="DceATSlRpGMMkKY4C4FG-1" source="rTdd7VrtHyA9nsqa02au-10" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="rTdd7VrtHyA9nsqa02au-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="PLhHAtMGk9FKuR4mlQ3d-2" edge="1" parent="DceATSlRpGMMkKY4C4FG-1" source="rTdd7VrtHyA9nsqa02au-10" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="PLhHAtMGk9FKuR4mlQ3d-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-10" parent="DceATSlRpGMMkKY4C4FG-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="60" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-13" edge="1" parent="DceATSlRpGMMkKY4C4FG-1" source="rTdd7VrtHyA9nsqa02au-11" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="rTdd7VrtHyA9nsqa02au-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="PLhHAtMGk9FKuR4mlQ3d-3" edge="1" parent="DceATSlRpGMMkKY4C4FG-1" source="rTdd7VrtHyA9nsqa02au-11" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="PLhHAtMGk9FKuR4mlQ3d-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rTdd7VrtHyA9nsqa02au-11" parent="DceATSlRpGMMkKY4C4FG-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="770" y="220" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="8CLWglVBZhyBcxvuzsDT" name="UC3">
+        <mxGraphModel dx="876" dy="1015" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="xB7lbXnVB89M8uOvESq6-0"/>
+                <mxCell id="xB7lbXnVB89M8uOvESq6-1" parent="xB7lbXnVB89M8uOvESq6-0"/>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-0" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="3GEPQkK1zC87WrIh3voE-0">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="820.0000000000002" y="356.6666666666665" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-3" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="qpujIvb8wsCrk8U8_Jti-0">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="820.0000000000002" y="356.6666666666665" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-4" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="UuYcAcKwg3hg8Tfzd3h_-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="820.0000000000002" y="356.6666666666665" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-1" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" source="UuYcAcKwg3hg8Tfzd3h_-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="3GEPQkK1zC87WrIh3voE-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-2" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" source="UuYcAcKwg3hg8Tfzd3h_-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="qpujIvb8wsCrk8U8_Jti-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UuYcAcKwg3hg8Tfzd3h_-0" parent="xB7lbXnVB89M8uOvESq6-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="100" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="UuYcAcKwg3hg8Tfzd3h_-3" edge="1" parent="xB7lbXnVB89M8uOvESq6-1" source="UuYcAcKwg3hg8Tfzd3h_-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.023;entryY=0.318;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="UuYcAcKwg3hg8Tfzd3h_-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="BabF0eKwtClGKR9DAxoF-0" parent="xB7lbXnVB89M8uOvESq6-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="Moring Fajar Jaya" vertex="1">
+                    <mxGeometry height="440" width="430" x="220" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="UuYcAcKwg3hg8Tfzd3h_-2" parent="BabF0eKwtClGKR9DAxoF-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC03&#xa;Melihat Detail Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="140" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="3GEPQkK1zC87WrIh3voE-0" parent="BabF0eKwtClGKR9DAxoF-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC02&#xa;Melihat Katalog Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="140" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="qpujIvb8wsCrk8U8_Jti-0" parent="BabF0eKwtClGKR9DAxoF-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="150" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="GElGBp-ghoD3wFeKL_Ru-6" parent="xB7lbXnVB89M8uOvESq6-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="820" y="330" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="vAsVOxj70apXFfS9uJxr" name="UC4">
+        <mxGraphModel dx="774" dy="896" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="7t6CRyZZy82ysACBXBWJ-0"/>
+                <mxCell id="7t6CRyZZy82ysACBXBWJ-1" parent="7t6CRyZZy82ysACBXBWJ-0"/>
+                <mxCell id="zBe1lAj0YLtO1g_y7ts4-0" parent="7t6CRyZZy82ysACBXBWJ-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="Diagram Heading" vertex="1">
+                    <mxGeometry height="620" width="450" x="140" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="zBe1lAj0YLtO1g_y7ts4-1" parent="zBe1lAj0YLtO1g_y7ts4-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC04&#xa;Registrasi Akun" vertex="1">
+                    <mxGeometry height="60" width="180" x="145" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="MgKHmGIesHR7Yj9lA6SK-0" parent="zBe1lAj0YLtO1g_y7ts4-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="135" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="i7aEObiSzrWrEO-GZ3gI-0" parent="zBe1lAj0YLtO1g_y7ts4-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC02&#xa;Melihat Katalog Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="125" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="KT8qaolo6a8bRB1oX36I-0" parent="zBe1lAj0YLtO1g_y7ts4-0" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC03&#xa;Melihat Detail Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="125" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-1" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="vU9HByEcdWpyZg3NHvi7-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="MgKHmGIesHR7Yj9lA6SK-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-2" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="vU9HByEcdWpyZg3NHvi7-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="i7aEObiSzrWrEO-GZ3gI-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-3" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="vU9HByEcdWpyZg3NHvi7-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KT8qaolo6a8bRB1oX36I-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-4" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="vU9HByEcdWpyZg3NHvi7-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="zBe1lAj0YLtO1g_y7ts4-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vU9HByEcdWpyZg3NHvi7-0" parent="7t6CRyZZy82ysACBXBWJ-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="50" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-5" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="ZjRNxSHOaD0rsmtd8ZB7-0" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="MgKHmGIesHR7Yj9lA6SK-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-6" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="ZjRNxSHOaD0rsmtd8ZB7-0" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="i7aEObiSzrWrEO-GZ3gI-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-0" parent="7t6CRyZZy82ysACBXBWJ-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="690" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="ZjRNxSHOaD0rsmtd8ZB7-7" edge="1" parent="7t6CRyZZy82ysACBXBWJ-1" source="ZjRNxSHOaD0rsmtd8ZB7-0" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.978;entryY=0.656;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="KT8qaolo6a8bRB1oX36I-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="oca5Sz9IWOhnnXVkYckJ" name="UC5">
+        <mxGraphModel dx="710" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="94RDmgsm42Et6Rkn1oaN-0"/>
+                <mxCell id="94RDmgsm42Et6Rkn1oaN-1" parent="94RDmgsm42Et6Rkn1oaN-0"/>
+                <mxCell id="I-LMI5494DxRrNQavc6X-5" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="I-LMI5494DxRrNQavc6X-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m463qnzdGTwAZ-JOaVlr-0" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="mIkyTCNOfhM4A-7OcEHO-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m463qnzdGTwAZ-JOaVlr-1" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="iBmeYa-lxQcmN4_i78Eq-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m463qnzdGTwAZ-JOaVlr-2" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="hU8pJrVHevH6Sh9ZIXwx-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="m463qnzdGTwAZ-JOaVlr-3" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-0" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="asFGxJlK0Etxzd0B4Xqp-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-0" parent="94RDmgsm42Et6Rkn1oaN-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="80" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-6" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="I-LMI5494DxRrNQavc6X-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4aVr_mpAJzsOLsUPasO_-0" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="mIkyTCNOfhM4A-7OcEHO-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4aVr_mpAJzsOLsUPasO_-1" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="iBmeYa-lxQcmN4_i78Eq-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4aVr_mpAJzsOLsUPasO_-2" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-1" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="hU8pJrVHevH6Sh9ZIXwx-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-1" parent="94RDmgsm42Et6Rkn1oaN-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="700" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-2" parent="94RDmgsm42Et6Rkn1oaN-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;fontStyle=1" value="Diagram Heading" vertex="1">
+                    <mxGeometry height="620" width="410" x="220" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-4" parent="I-LMI5494DxRrNQavc6X-2" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC05&#xa;Login" vertex="1">
+                    <mxGeometry height="60" width="180" x="115" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="asFGxJlK0Etxzd0B4Xqp-0" parent="I-LMI5494DxRrNQavc6X-2" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC04&#xa;Registrasi Akun" vertex="1">
+                    <mxGeometry height="60" width="180" x="115" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="hU8pJrVHevH6Sh9ZIXwx-0" parent="I-LMI5494DxRrNQavc6X-2" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC03&#xa;Melihat Detail Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="115" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="iBmeYa-lxQcmN4_i78Eq-0" parent="I-LMI5494DxRrNQavc6X-2" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC02&#xa;Melihat Katalog Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="115" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="mIkyTCNOfhM4A-7OcEHO-0" parent="I-LMI5494DxRrNQavc6X-2" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="125" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-7" edge="1" parent="94RDmgsm42Et6Rkn1oaN-1" source="I-LMI5494DxRrNQavc6X-3" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="I-LMI5494DxRrNQavc6X-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="I-LMI5494DxRrNQavc6X-3" parent="94RDmgsm42Et6Rkn1oaN-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Admin" vertex="1">
+                    <mxGeometry height="80" width="40" x="690" y="560" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="rJT7KwIH1nW-RfaL_MUa" name="UC6">
+        <mxGraphModel dx="2097" dy="1131" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="GF5EFEfcHrRvo7hnjrur-0"/>
+                <mxCell id="GF5EFEfcHrRvo7hnjrur-1" parent="GF5EFEfcHrRvo7hnjrur-0"/>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-1" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-2" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-3" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-4" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-5" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-6" style="edgeStyle=none;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-15">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-6" parent="GF5EFEfcHrRvo7hnjrur-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung" vertex="1">
+                    <mxGeometry height="80" width="40" x="100" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-7" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-12" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="KflLHWqNAN0elBAP8qIv-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-8" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-12" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-9" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-12" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-10" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-12" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-11" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-12" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-12" parent="GF5EFEfcHrRvo7hnjrur-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pelanggan" vertex="1">
+                    <mxGeometry height="80" width="40" x="720" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-13" parent="GF5EFEfcHrRvo7hnjrur-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;fontStyle=1" value="Diagram Heading" vertex="1">
+                    <mxGeometry height="690" width="420" x="240" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-14" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC05&#xa;Login" vertex="1">
+                    <mxGeometry height="60" width="180" x="115" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-15" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC04&#xa;Registrasi Akun" vertex="1">
+                    <mxGeometry height="60" width="180" x="115" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-16" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC03&#xa;Melihat Detail Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="115" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-17" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC02&#xa;Melihat Katalog Produk" vertex="1">
+                    <mxGeometry height="60" width="200" x="115" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-18" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC01&#xa;Melihat Halaman Home" vertex="1">
+                    <mxGeometry height="60" width="180" x="125" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-19" parent="KflLHWqNAN0elBAP8qIv-13" style="ellipse;whiteSpace=wrap;html=1;" value="MJF-UC06&#xa;Memilih Varian Produk" vertex="1">
+                    <mxGeometry height="60" width="220" x="105" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-20" edge="1" parent="GF5EFEfcHrRvo7hnjrur-1" source="KflLHWqNAN0elBAP8qIv-21" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="KflLHWqNAN0elBAP8qIv-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="KflLHWqNAN0elBAP8qIv-21" parent="GF5EFEfcHrRvo7hnjrur-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Admin" vertex="1">
+                    <mxGeometry height="80" width="40" x="710" y="580" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
